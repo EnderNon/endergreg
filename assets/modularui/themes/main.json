@@ -1,0 +1,76 @@
+{
+	"parent": "gregtech:standard",
+	"defaultWidth": 18,
+	"defaultHeight": 18,
+	"background": null,
+	"hoverBackground": "none",
+	"color": "#FFFFFFFF",
+	"textColor": "#FF404040",
+	"textShadow": false,
+	"iconColor": "#FF404040",
+	"panel": {
+		"background": {
+			"type": "texture",
+			"id": "display"
+		}
+	},
+	"button": {
+		"background": {
+			"type": "texture",
+			"id": "mc_button"
+		},
+		"textColor": "#FFFFFFFF",
+		"textShadow": true
+	},
+	"button:hover": {
+		"background": {
+			"type": "texture",
+			"id": "mc_button_hovered"
+		}
+	},
+	"itemSlot": {
+		"background": {
+			"type": "texture",
+			"id": "slot_item"
+		},
+		"slotHoverColor": "#60FFFFFF"
+	},
+	"fluidSlot": {
+		"background": {
+			"type": "texture",
+			"id": "slot_fluid"
+		},
+		"slotHoverColor": "#60FFFFFF"
+	},
+	"textField": {
+		"background": {
+			"type": "texture",
+			"id": "display_small"
+		},
+		"textColor": "#FFFFFFFF",
+		"markedColor": "#FF2F72A8",
+		"hintColor": "#FF5F5F5F"
+	},
+	"toggleButton": {
+		"background": {
+			"type": "texture",
+			"id": "mc_button"
+		},
+		"textColor": "#FFFFFFFF",
+		"textShadow": true,
+		"selectedBackground": {
+			"type": "texture",
+			"id": "mc_button_disabled"
+		},
+		"selectedColor": "#FFFFFFFF",
+		"selectedTextColor": "#FFFFFFFF",
+		"selectedTextShadow": true
+	},
+	"toggleButton:hover": {
+		"background": {
+			"type": "texture",
+			"id": "mc_button_hovered"
+		},
+		"selectedBackground": "none"
+	}
+}
