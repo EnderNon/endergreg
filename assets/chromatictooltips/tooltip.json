@@ -1,0 +1,45 @@
+{
+    "$panel": {
+        "margin": 2,
+        "padding": 6,
+
+        "fontColors": {
+            "black": "0xFF555555"
+        },
+        "fontShadow": true,
+        "sectionSpacing": 4,
+
+        "decorators": [{
+            "type": "background",
+            "color": "0xCC1D152E",
+            "corner": true
+        },{
+            "type": "border",
+            "color": ["0xFFA88BE3", "0xFF7258A6"],
+            "margin": 1
+        }]
+    },
+
+    "styles": [{
+        "$ref": "$panel"
+    }, {
+        "context": "item",
+        "$ref": "$panel",
+
+        "sections": {
+            "amount": {
+                "place": "header",
+                "modes": ["always"],
+                "fontShadow": true,
+                "fontColors": {
+                    "gray": "0x555555"
+                },
+                "marginBottom": -2
+            },
+            "keyboard-modifier": {
+                "place": "footer",
+                "modes": ["always"]
+            }
+        }
+    }]
+}
