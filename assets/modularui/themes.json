@@ -2,6 +2,7 @@
     "mui_endernon": "modularui:main",
     "querns_toolbox": "modularui:querns_toolbox",
     "screens": {
-        "gregtech:Field Engineer's Toolbox": "querns_toolbox"
+        "gregtech:Field Engineer's Toolbox": "querns_toolbox",
+        "gregtech:infinite_spray": "querns_toolbox"
     }
 }

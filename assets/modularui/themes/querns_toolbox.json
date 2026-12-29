@@ -30,9 +30,35 @@
     "itemSlot": {
         "background": {
             "type": "texture",
-            "id": "slot_item"
+            "location": "endernon:gui/slot/toolbox_slot"
         },
-        "slotHoverColor": "#60FFFFFF"
+        "slotHoverColor": "#60FF5E5E"
+    },
+    "itemSlot:playerMainInventory": {
+        "background": {
+            "type": "texture",
+            "location": "endernon:gui/slot/toolbox_slot"
+        }
+    },
+    "itemSlot:playerHotbar": {
+        "background": {
+            "type": "texture",
+            "location": "endernon:gui/slot/toolbox_slot"
+        }
+    },
+    "CustomItemSlot:itemSlot": {
+        "background": {
+            "type": "texture",
+            "location": "endernon:gui/slot/toolbox_slot"
+        },
+        "slotHoverColor": "#60FF5E5E"
+    },
+    "itemSlot:CustomItemSlot": {
+        "background": {
+            "type": "texture",
+            "location": "endernon:gui/slot/toolbox_slot"
+        },
+        "slotHoverColor": "#60FF5E5E"
     },
     "fluidSlot": {
         "background": {
